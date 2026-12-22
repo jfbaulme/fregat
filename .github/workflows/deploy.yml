@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: 22
       - name: Installer les dépendances
-        run: npm install
+        run: npm install --legacy-peer-deps
       - name: Compiler l'application
         run: npm run build
       - name: Publier l'artefact Pages
