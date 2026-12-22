@@ -32,7 +32,7 @@ function createSessionSalt(): string {
   return String(Date.now());
 }
 
-const DEMO_FILE_URL = '/assets/aistudio/donn_es_test2_af7cbd14.csv';
+const DEMO_FILE_URL = './assets/aistudio/donn_es_test2_af7cbd14.csv';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<AppTab>('importer');
