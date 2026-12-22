@@ -178,7 +178,8 @@ export function ImportView({
                   {dataset ? 'Remplacer le fichier CSV importé' : 'Importer un fichier CSV Fregata'}
                 </h2>
                 <p className="mt-1 text-sm text-gris-425">
-                  Glissez-déposez votre fichier ici ou parcourez votre ordinateur.
+                  Glissez-déposez votre fichier ici ou parcourez votre ordinateur.<br />
+                  Le fichier doit impérativement contenir l'année scolaire en première colonne <br />
                   Encodages reconnus automatiquement : UTF-16 LE/BE, UTF-8, Windows-1252.
                 </p>
               </div>
